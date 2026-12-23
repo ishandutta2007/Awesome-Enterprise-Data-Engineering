@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Databricks Data Engineering](https://databricks.com)**  
-
-  Cloud lakehouse data engineering platform uniting Apache Spark, Delta Live Tables (DLT) declarative ETL pipelines, Photon vectorized compute, Unity Catalog, and Databricks Workflows.
-
-
-
-- **[Snowflake AI Data Cloud](https://snowflake.com)**  
-
-  Managed cloud data platform offering Snowpark Python/Java/Scala pipelines, Dynamic Tables for declarative streaming transformations, Streams & Tasks, and Apache Iceberg support.
-
-
-
-- **[dbt Cloud](https://getdbt.com)**  
-
-  Managed analytics engineering platform providing a cloud IDE, CI/CD slim builds, automated job scheduling, dbt Mesh cross-project governance, and a unified Semantic Layer.
-
-
-
-- **[Fivetran](https://fivetran.com)**  
-
-  Zero-maintenance automated ELT data movement service offering 500+ pre-built connectors with automated schema drift handling, incremental syncs, and log-based CDC.
-
-
-
-- **[Airbyte Cloud](https://airbyte.com)**  
-
-  Managed cloud ELT platform built on the open-source Airbyte connector catalog featuring a visual Connector Builder, AI-assisted schema mapping, and automated warehouse loading.
-
-
-
-- **[Matillion Data Productivity Cloud](https://matillion.com)**  
-
-  Cloud-native visual and code-optional data pipeline platform engineered to ingest, transform, and orchestrate high-volume workloads directly inside Snowflake, Databricks, BigQuery, and Redshift.
-
-
-
-- **[Qlik Talend Cloud (formerly Talend)](https://qlik.com)**  
-
-  Enterprise data integration, quality, and governance suite combining visual ETL/ELT job design, API services, and automated data trust scoring across hybrid environments.
-
-
-
-- **[Informatica Intelligent Data Management Cloud (IDMC)](https://informatica.com)**  
-
-  Enterprise cloud data management platform powered by CLAIRE AI offering high-scale ETL/ELT, Master Data Management (MDM), data catalog, and cloud application integration.
-
-
-
-- **[Astronomer (Astro)](https://astronomer.io)**  
-
-  Enterprise commercial platform for Apache Airflow delivering managed cloud deployments, Astro Runtime optimizations, lineage observability, and CI/CD developer workflows.
-
-
-
-- **[Dagster+ (formerly Dagster Cloud)](https://dagster.io)**  
-
-  Managed cloud orchestration platform built around software-defined data assets featuring serverless/hybrid execution, automated branch deployments, and built-in data lineage.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Databricks Data Engineering](https://databricks.com)** | Cloud lakehouse data engineering platform uniting Apache Spark, Delta Live Tables (DLT) declarative ETL pipelines, Photon vectorized compute, Unity Catalog, and Databricks Workflows. | From $0.069/DBU (Jobs/AI), $0.22/DBU (SQL Warehouse), $0.40/DBU (All-Purpose) + cloud VM costs | 14-day free trial (~$400 in platform/compute credits; underlying cloud VM costs still apply) | $236B valuation ($8B+ ARR) |
+| **[Snowflake AI Data Cloud](https://snowflake.com)** | Managed cloud data platform offering Snowpark Python/Java/Scala pipelines, Dynamic Tables for declarative streaming transformations, Streams & Tasks, and Apache Iceberg support. | Standard Edition: $2.00/credit (Enterprise: $3.00/credit; storage ~$23/TB/mo) | 30-day free trial with $400 in usage credits | ~$100B–$105B market cap ($6B+ product revenue run-rate) |
+| **[Qlik Talend Cloud (formerly Talend)](https://qlik.com)** | Enterprise data integration, quality, and governance suite combining visual ETL/ELT job design, API services, and automated data trust scoring across hybrid environments. | From ~$15,000+/year (Starter/Standard capacity-metered enterprise bundles) | 14-day free trial (no credit card required; core integration & shaping features) | ~$10B valuation ($1B–$1.5B annual revenue) |
+| **[Informatica Intelligent Data Management Cloud (IDMC)](https://informatica.com)** | Enterprise cloud data management platform powered by CLAIRE AI offering high-scale ETL/ELT, Master Data Management (MDM), data catalog, and cloud application integration. | From ~$131,760/year (baseline 120 IPU/month AWS Marketplace enterprise bundle) | 30-day free trial for Cloud Data Integration & Real-Time Integration modules (corporate email required) | ~$7.6B–$7.9B market cap (~$1.6B–$1.7B annual revenue) |
+| **[Fivetran](https://fivetran.com)** | Zero-maintenance automated ELT data movement service offering 500+ pre-built connectors with automated schema drift handling, incremental syncs, and log-based CDC. | ~$500 per million MAR (Standard tier; $5/mo minimum base charge per connection) | Free forever plan up to 500,000 MAR/month + 14-day account trial | $5.6B valuation ($300M+ ARR) |
+| **[dbt Cloud](https://getdbt.com)** | Managed analytics engineering platform providing a cloud IDE, CI/CD slim builds, automated job scheduling, dbt Mesh cross-project governance, and a unified Semantic Layer. | Starter Plan: $100/developer seat/month (up to 5 seats, 15,000 model builds/mo) | Free forever Developer plan: 1 seat, 1 project, up to 3,000 successful model builds/month | $4.2B valuation ($100M+ ARR) |
+| **[Airbyte Cloud](https://airbyte.com)** | Managed cloud ELT platform built on the open-source Airbyte connector catalog featuring a visual Connector Builder, AI-assisted schema mapping, and automated warehouse loading. | Standard Plan: $20/month (includes 5 credits / ~1 GB sync; $5 per extra credit) | 14-day free trial with 400 trial credits (no upfront credit card required) | $1.5B–$2B valuation (~$10M–$20M est. revenue) |
+| **[Matillion Data Productivity Cloud](https://matillion.com)** | Cloud-native visual and code-optional data pipeline platform engineered to ingest, transform, and orchestrate high-volume workloads directly inside Snowflake, Databricks, BigQuery, and Redshift. | From ~$1,000/month ($12,000+/year) + cloud warehouse compute costs | 14-day free trial with 500 free trial credits (1–3 credits/task hour) | $1.5B valuation (~$90M–$93M annual revenue) |
+| **[Astronomer (Astro)](https://astronomer.io)** | Enterprise commercial platform for Apache Airflow delivering managed cloud deployments, Astro Runtime optimizations, lineage observability, and CI/CD developer workflows. | Developer Plan: $0.35/hr per deployment + $0.13/hr worker compute (Team: $0.42/hr) | 14-day free trial with ~$20 in trial credits (no permanent free tier) | ~$775M–$778M primary valuation (tens of millions ARR) |
+| **[Dagster+ (formerly Dagster Cloud)](https://dagster.io)** | Managed cloud orchestration platform built around software-defined data assets featuring serverless/hybrid execution, automated branch deployments, and built-in data lineage. | Solo Plan: $10/month base + $0.040/credit & $0.010/min serverless compute (Starter: $100/mo) | 30-day free trial on paid tiers (no permanent free cloud tier; OSS self-hosted is free) | $47M total funding raised (private; revenue/valuation undisclosed) |
 
 
 
